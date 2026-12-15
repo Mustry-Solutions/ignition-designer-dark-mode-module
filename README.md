@@ -1,6 +1,6 @@
 # Designer Dark Mode
 
-A **dark mode** for the Ignition Designer, packaged as an Ignition module — the
+A **dark mode** for the Ignition Designer, packaged as an Ignition module: the
 most-requested Designer idea on Inductive Automation's ideas portal.
 
 ![The Ignition Designer with dark mode enabled](docs/images/designer-dark.png)
@@ -23,9 +23,9 @@ consultancy that builds Ignition systems and modules. See
 
 Ignition ships the Designer with a light, Synthetica-based look and feel and no
 dark option. Designer Dark Mode adds a **Tools → Dark Mode** menu that restyles the
-whole Designer — dock panels, trees, tables, menus, the Perspective component
+whole Designer (dock panels, trees, tables, menus, the Perspective component
 palette and property editor, the tag browser and tag editor, the script editors
-and output console, dialogs, and icons — to a dark theme built on
+and output console, dialogs, and icons) to a dark theme built on
 [FlatLaf](https://www.formdev.com/flatlaf/). The menu has three choices:
 
 | Choice | What the Designer does |
@@ -115,7 +115,7 @@ Some surfaces are left light **on purpose**, because they render *your* content
 rather than the Designer's chrome, and theming them would misrepresent what your
 users will actually see:
 
-- the **Perspective view canvas**, which renders the view as a session would —
+- the **Perspective view canvas**, which renders the view as a session would:
   it follows the session's own theme, not the Designer's;
 - **Symbol Factory thumbnails**, which are the symbol artwork itself.
 
@@ -132,13 +132,13 @@ The module has been developed and checked by eye on macOS. Its automated
 checks run on Windows and Linux too, but nobody has yet sat in front of a
 Designer there. If you do and something is off, the debug log at
 `~/.ignition/designer-dark-mode.log` opens with an `env:` block describing your
-JVM — please include it in the report. One thing it will tell you directly: if
+JVM. Please include it in the report. One thing it will tell you directly: if
 the status bar says the JVM has not opened `java.awt`, add
 `--add-opens java.desktop/java.awt=ALL-UNNAMED` under *Additional JVM
 Arguments* for the gateway in the Designer Launcher and relaunch.
 
 Everything else in the Designer is themed. If you find a surface that is not,
-that is a bug worth reporting — the
+that is a bug worth reporting. The
 [QA checklist](docs/QA-CHECKLIST.md) tracks what has been swept and what has
 not.
 
@@ -166,7 +166,7 @@ You do not need to build anything.
 
 Requires Ignition **8.3.0** or newer, or **8.1.33** or newer on 8.1. Older 8.1
 releases run the Designer on Java 11, and this module needs Java 17. Both files
-are built from the same code. Upgrading is the same flow — install the newer
+are built from the same code. Upgrading is the same flow: install the newer
 `.modl` over the old one and relaunch the Designer. When you move a gateway
 from 8.1 to 8.3, install the 8.3 file after the upgrade.
 
@@ -221,12 +221,12 @@ If you need to reset it by hand, see
 
 ## Build
 
-You only need this to develop the module — to *use* it, see
+You only need this to develop the module. To *use* it, see
 [Install](#install) above.
 
 Requirements: **JDK 17** (the Gradle toolchain will use it) and internet access
-to Inductive Automation's Maven repository. Everything else — Gradle 9.7.1, the
-module plugin, FlatLaf — is resolved automatically.
+to Inductive Automation's Maven repository. Everything else (Gradle, the module
+plugin, FlatLaf) is resolved automatically.
 
 ```bash
 ./gradlew build                       # Ignition 8.3
@@ -301,20 +301,20 @@ docs/                       Architecture and development guides
 
 ## Documentation
 
-- **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** — how the dark theme is
+- **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**: how the dark theme is
   applied, why it takes so much machinery, and the Ignition implementation
   details it depends on. Read this before changing theming code.
-- **[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)** — build, run, deploy, debug, and
+- **[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)**: build, run, deploy, debug, and
   sign; the diagnostic tools; how to fix a "still light" component.
-- **[docs/QA-CHECKLIST.md](docs/QA-CHECKLIST.md)** — the dark-mode sweep of
+- **[docs/QA-CHECKLIST.md](docs/QA-CHECKLIST.md)**: the dark-mode sweep of
   Designer surfaces, run before a release.
-- **[ops/README.md](ops/README.md)** — the local dev gateway.
+- **[ops/README.md](ops/README.md)**: the local dev gateway.
 
 ## Prior art
 
 Inductive Automation's Exchange already has a
 [Dark Mode for the Designer](https://inductiveautomation.com/exchange/2719/overview)
-by Justin Edwards — a well-polished Jython script, MIT licensed, that has been
+by Justin Edwards: a well-polished Jython script, MIT licensed, that has been
 serving this need on Ignition 8.1 since 2024. Since version 1.3.0
 (3 September 2026) it runs on **8.3** as well. On both lines you have a
 choice (this module needs 8.1.33 or newer on 8.1).
@@ -325,7 +325,7 @@ gateway instead of being imported into each project, is toggled from the Tools
 menu, and needs no Vision client tag to persist. Under the hood it swaps the
 Designer's look and feel for [FlatLaf](https://www.formdev.com/flatlaf/) and
 restyles Ignition's own design tokens, rather than painting enumerated
-components one class at a time — which means surfaces nobody has explicitly
+components one class at a time, which means surfaces nobody has explicitly
 catalogued come out dark by default.
 
 One difference cuts the other way. Because the script never swaps the look and
@@ -372,13 +372,13 @@ a review of an existing architecture,
 
 ## Contributing
 
-Bug reports and pull requests are welcome — see
+Bug reports and pull requests are welcome. See
 [CONTRIBUTING.md](CONTRIBUTING.md). Security issues should go through the
 private channels in [SECURITY.md](SECURITY.md) rather than a public issue.
 
 ## Licensing & support
 
-Licensed under the **Apache License, Version 2.0** — see [LICENSE](LICENSE).
+Licensed under the **Apache License, Version 2.0**. See [LICENSE](LICENSE).
 
 The module is **free**: no trial period, no activation, no per-seat or
 per-gateway fee, and it may be installed on any number of gateways. Bundled
