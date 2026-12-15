@@ -9,6 +9,12 @@ the old one, otherwise a before/after comparison is meaningless.
 | `designer-light.png` | The Designer with dark mode **off** (stock Synthetica) |
 | `designer-dark.png` | The same frame with dark mode **on** |
 
+The repository's social preview card (`docs/assets/social-preview.svg`, which
+embeds a crop of `designer-dark.png`, rendered to `social-preview.png`) goes
+stale with it. After replacing the screenshot, update the crop in the SVG,
+render the PNG at 1280x640 and upload it again under Settings, General, Social
+preview.
+
 Filenames are stable on purpose: replacing them in place keeps every existing
 reference — README, issues, release notes — pointing at the current image. Do
 not add dates or version numbers.
