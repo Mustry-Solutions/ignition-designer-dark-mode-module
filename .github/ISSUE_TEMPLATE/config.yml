@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Known limitations
+    url: https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module#known-limitations
+    about: What the module leaves light on purpose, and what is still open.
+  - name: Report a security vulnerability
+    url: https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module/security/advisories/new
+    about: Report it privately, not in a public issue.
+  - name: Paid work and other Ignition modules
+    url: https://mustrysolutions.com/contact-us
+    about: Contact Mustry Solutions for module development or help with an Ignition project.
