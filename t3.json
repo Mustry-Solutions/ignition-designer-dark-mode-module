@@ -1,0 +1,61 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "iconPath": ".t3/icon.svg",
+  "defaultThreadEnvMode": "worktree",
+  "scripts": [
+    {
+      "name": "Build and test",
+      "command": "./gradlew build && ./gradlew build -Pignition.line=8.1",
+      "icon": "test"
+    },
+    {
+      "name": "LaF harness",
+      "command": "ops/laf-harness-watchdog.sh",
+      "icon": "test"
+    },
+    {
+      "name": "LaF harness (windowed)",
+      "command": "ops/laf-harness-watchdog.sh -Pharness.windowed=true",
+      "icon": "test"
+    },
+    {
+      "name": "Start gateway",
+      "command": "ops/setup.sh",
+      "icon": "play",
+      "previewUrl": "http://localhost:8088"
+    },
+    {
+      "name": "Deploy",
+      "command": "ops/deploy.sh",
+      "icon": "build",
+      "previewUrl": "http://localhost:8088"
+    },
+    {
+      "name": "Deploy (8.1)",
+      "command": "IGNITION_LINE=8.1 ops/deploy.sh",
+      "icon": "build",
+      "previewUrl": "http://localhost:9588"
+    },
+    {
+      "name": "Gateway status",
+      "command": "ops/status.sh",
+      "icon": "debug"
+    },
+    {
+      "name": "Gateway logs",
+      "command": "ops/logs.sh",
+      "icon": "debug",
+      "stopOnSettle": true
+    },
+    {
+      "name": "Stop gateway",
+      "command": "ops/teardown.sh",
+      "icon": "configure"
+    },
+    {
+      "name": "Stop 8.1 gateway",
+      "command": "IGNITION_LINE=8.1 ops/teardown.sh",
+      "icon": "configure"
+    }
+  ]
+}
