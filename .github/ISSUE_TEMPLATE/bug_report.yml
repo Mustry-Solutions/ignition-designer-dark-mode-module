@@ -1,0 +1,76 @@
+name: Bug report
+description: A surface that stays light, a switch that fails, a light theme that does not come back, or any other problem with the module.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [Known limitations](https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module#known-limitations) first. Some surfaces stay light on purpose, and Vision windows look dark in the Designer by design.
+
+        Do not paste content from customer projects. Crop screenshots and logs to what shows the problem.
+  - type: input
+    id: module-version
+    attributes:
+      label: Module version
+      description: Shown in Tools → About Designer Dark Mode.
+      placeholder: 0.6.2
+    validations:
+      required: true
+  - type: input
+    id: ignition-version
+    attributes:
+      label: Ignition version
+      placeholder: 8.3.8, 8.1.55
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system of the Designer
+      placeholder: Windows 11, macOS 15, Ubuntu 24.04
+    validations:
+      required: true
+  - type: dropdown
+    id: choice
+    attributes:
+      label: Dark Mode choice
+      description: Which choice under Tools → Dark Mode was active when it happened?
+      options:
+        - Dark
+        - Match System
+        - Light (after switching back from dark)
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Which part of the Designer, and what it looks like. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a project with a Perspective view
+        2. Tools → Dark Mode → Dark
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Debug log
+      description: |
+        The relevant part of `~/.ignition/designer-dark-mode.log`, including the `env:` block written at the first theme switch of the session.
+        For a surface that stays light, hover over it and press Cmd/Ctrl+Shift+I first: that writes the component chain under the cursor to the same log.
+      render: text
+    validations:
+      required: false

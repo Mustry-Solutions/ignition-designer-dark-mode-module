@@ -7,9 +7,10 @@ discussions, or pull requests.**
 
 Instead, use one of these private channels:
 
-- **GitHub Private Vulnerability Reporting** — on this repository, go to the
-  **Security** tab → **Report a vulnerability** (preferred).
-- **Email** — `hello@mustrysolutions.com` with the details below.
+- **GitHub Private Vulnerability Reporting** (preferred):
+  [report a vulnerability](https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module/security/advisories/new),
+  or go to the **Security** tab → **Report a vulnerability**.
+- **Email**: `hello@mustrysolutions.com` with the details below.
 
 Please include:
 

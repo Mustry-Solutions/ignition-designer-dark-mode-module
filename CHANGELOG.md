@@ -35,6 +35,10 @@ version parser is numeric-only and rejects a prerelease suffix at install time.
   missing popup borders on Windows 11 in VMs and remote sessions, and for
   gaps next to table grid lines on Windows at 125 %, 150 % and 175 % scaling.
 
+- The README opens with a logo, badges and quick links, and new issues start
+  from a bug report or feature request form that asks for the module,
+  Ignition and OS versions and the debug log (docs only; no behaviour change).
+
 ### Fixed
 
 - **The Vision Border Chooser paints under dark, and so does a Field Border**
