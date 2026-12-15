@@ -1,9 +1,32 @@
-# Designer Dark Mode
+<div align="center">
 
-A **dark mode** for the Ignition Designer, packaged as an Ignition module: the
-most-requested Designer idea on Inductive Automation's ideas portal.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg">
+  <img src="docs/assets/logo.svg" alt="Designer Dark Mode" width="420">
+</picture>
 
-![The Ignition Designer with dark mode enabled](docs/images/designer-dark.png)
+<p>A dark theme for the Ignition Designer, packaged as a free Ignition module and built on FlatLaf.</p>
+
+<p>
+  <a href="https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module/actions/workflows/ci.yml"><img src="https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module/releases/latest"><img src="https://img.shields.io/github/v/release/Mustry-Solutions/ignition-designer-dark-mode-module" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License: Apache-2.0"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/Ignition-8.1.33%2B%20%7C%208.3%2B-informational" alt="Ignition 8.1.33+ and 8.3+"></a>
+</p>
+
+<p>
+  <a href="https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module/releases/latest">Download</a> ·
+  <a href="#install">Install</a> ·
+  <a href="https://mustrysolutions.com/ignition-modules/designer-dark-mode">Website</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
+
+<img src="docs/images/designer-dark.png" alt="The Ignition Designer with dark mode enabled">
+
+</div>
+
+A dark mode is the most-requested Designer idea on Inductive Automation's ideas
+portal.
 
 **[Download the latest release](https://github.com/Mustry-Solutions/ignition-designer-dark-mode-module/releases/latest)**,
 install the `.modl` on your gateway, relaunch the Designer, and turn it on with
