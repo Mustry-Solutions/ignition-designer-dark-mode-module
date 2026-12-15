@@ -69,7 +69,7 @@ body:
     attributes:
       label: Debug log
       description: |
-        The relevant part of `~/.ignition/designer-dark-mode.log`, including the `env:` block at the top of the session.
+        The relevant part of `~/.ignition/designer-dark-mode.log`, including the `env:` block written at the first theme switch of the session.
         For a surface that stays light, hover over it and press Cmd/Ctrl+Shift+I first: that writes the component chain under the cursor to the same log.
       render: text
     validations:
