@@ -356,6 +356,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check module signing policy
+        uses: Mustry-Solutions/.github/actions/check-signing@48cc9a4bc711d36974f5d75c150aca30f78cb051
+        with:
+          mode: dual
+
       - name: Every harness row passed
         run: |
           echo "harness matrix: ${{ needs.harness.result }}, code changed: ${{ needs.changes.outputs.code }}"
