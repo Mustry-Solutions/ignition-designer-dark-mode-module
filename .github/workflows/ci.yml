@@ -159,10 +159,7 @@ jobs:
           key: gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle*') }}
           restore-keys: gradle-${{ runner.os }}-
 
-      # No signing properties are passed, so skipModlSigning leaves the module
-      # unsigned here (build.gradle.kts). That is what we want for CI: this job
-      # proves the module assembles, not that the release keys work — the
-      # release workflow's dry run covers signing.
+      # Only release tags sign the modules.
       # Both Ignition lines, from the same tree: 8.3 (the default) and 8.1,
       # which compiles against the 8.1 floor and is a separate .modl because no
       # single requiredIgnitionVersion is accepted by both gateways (see
@@ -359,6 +356,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check module signing policy
+        uses: Mustry-Solutions/.github/actions/check-signing@6633211d753921525c7e84656bdd46cc1554c00c
+        with:
+          mode: dual
+
       - name: Every harness row passed
         run: |
           echo "harness matrix: ${{ needs.harness.result }}, code changed: ${{ needs.changes.outputs.code }}"

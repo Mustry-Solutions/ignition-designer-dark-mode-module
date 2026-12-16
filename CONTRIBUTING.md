@@ -140,6 +140,5 @@ publishes the `.modl` via `.github/workflows/release.yml`. In order:
    the workflow refuses one. The tag also sets the module version
    (`-PreleaseVersion`); the workflow checks `module.xml` carries it.
 
-To test the signing secrets without publishing, run the workflow by hand
-(**Actions → Release → Run workflow**) with `dry_run` left on: it builds and
-signs, and uploads the `.modl` as a workflow artifact instead of releasing it.
+Manual runs upload both unsigned modules for testing. A release tag signs
+each target once with DigiCert KeyLocker and verifies each file inside it.
